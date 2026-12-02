@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --color-navy-900: #0A2540;
+  --color-navy-800: #0F3156;
+  --color-corp-600: #0052CC;
+  --color-corp-500: #1D4ED8;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+  }
+
+  body {
+    background-color: #F8FAFC;
+    overflow-x: hidden;
+  }
+}
